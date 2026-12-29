@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the paper and the version of the formal proof that you used."
+title: "The second largest spanning tree count for bipartite graphs of given order and diameter"
+version: "1.0.0"
+type: software
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+  - family-names: Luo
+    given-names: Xiaojuan
+    affiliation: East China University of Science and Technology
+license: Apache-2.0
