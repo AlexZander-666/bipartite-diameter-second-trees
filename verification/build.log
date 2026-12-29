@@ -1,0 +1,1265 @@
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Compiling Domain 3c0675c581a21ae96c83543767578fc5e7166403b7b13f174f7a98fd72a796c3
+Compiling Wings e12d0dea2f145c270374b564eb61c895c4623256d629e762d94f8d09865e9997
+'P285.wing_gap' depends on axioms: [propext]
+'P285.wing_ge_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.wing_eq_max_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.wing_eq_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.wing_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.wing_le_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.wing_second_attained' depends on axioms: [propext, Quot.sound]
+Compiling Layers b5255194bb0aee6efca2ca4f2ca5f4d75f16a75cab875c1e36230fde2f497dac
+Compiling Realize 8bb154ba2e2651c014ae8ef1adb0bf2dd80cc0991501646fec27194a720f8d07
+Compiling Count ed307de2ce1d88a82da0b7ab3cad7f3519f63b54a37844416d1bacb50e361d0b
+'P285.weightedTrees_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weightedTrees_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.tau_deleteEdge_add_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.edgeLoss_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weightedTrees_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.class_edgeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weightedTrees_orbit_firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.consecutiveLayerOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.edgeLoss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.sum_edgeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.edgeLoss_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weightedTrees_class_firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Kirchhoff aa8ccd5ea9b2714426e29c2c3c21aa345bd803feaf46df9398f1d83bbc3cc2e8
+'P285.det_mul_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.fiber_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.gram_unit_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.minor_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.minor_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.minor_only_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.tree_minor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.gram_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weightedLap_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weighted_matrix_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weighted_matrix_tree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weighted_matrix_tree_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weighted_matrix_tree_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Split 7740c4bb217a0c8ea8c125f8e4c47e79cf8d4426d9063ecb90de070414f8e67d
+'P285.split_three_identity' depends on axioms: [propext]
+'P285.split_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_three_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_near_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_gap_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.split_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Profile a9d46bc61b6f87daf9649fad14b6a830264247e56fe173a410fa2e10339cb700
+Compiling Quotient 16535b44a7a5ce78a95ab030e9f35666bfeeeb35ca588e03119a051db9053aee
+'P285.weighted_layer_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.tau_eq_fullProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.det_layer_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.layerBlock_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.pathMinor_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.quotient_path_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.layerDegree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.weighted_layer_product_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Interface bd86e183ab48a99f7f7f740c2aa66a530133d413f554c53714e114b8c1c49e30
+'P285.interface_loss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.interface_loss_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.interface_bridge_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.markAt_product_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.interfaceEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.markedTreeSum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.deletionRatio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P285.tau_pos_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Balance e88bbfd244ac38618edd53ebd4966d54c88de64aded89ecfeca68ee547d55ac1
+Compiling Budget 3c347dff0e999713c279412d98df937757991185cf5406207448b732d7e1d9ee
+Compiling Outer d79bc7bcc398fcf1be5b5b2aad238b2ad55d9785eec5d909f3d69e1f9420940d
+Compiling Peak ba868f9fc9000493ea7a0ee1c723ab9da36a3a24e330d2d6cb15904897c3f007
+Compiling Four 34255b25262a96c4bebfd17faabf94a3617f7ec7f392dfe9c609a74e8d035986
+Compiling Window e3c58f785710fa53239b193855637ef8dde7e77411e1cfbbe473aef23606a785
+Compiling Reduction 7b5ba2210887f03028ac193b6748df653c73469f63994d1d6776a7b93ac6db7e
+Compiling Classes 33fcdcab0e68a04a05a9bb165b9cd0d1132f0b4026e4da7167f45d69da9b58cc
+Compiling Assembly 18f02417f82cc178d4dea4ecf0e3c534c9109d42aea6a4d87f94cdf8e0b2c938
+Compiling Exchange 72a8e9c3e340322b9ff10ada69613313c5cb2bc9a3d7e637b20ebfdfab1f7b72
+Compiling Classification 1eae37fcb253e168a349716a49c0452c6ef6ff9dfa1e448ccd8b3948efba04f5
+Compiling StrictSecond 402df67d3d69096b277dd571af12795c21446ab296ab90e2f62e3d4b0826196a
+Compiling DeleteLegal c38e0f3c6ba4b1993147a222d7f891d21990633b091cb605cc9dde0dbb073a9d
+P285.delete_with_twin {V : Type} {f : V → ℕ} {a b : V} {d : ℕ} [Finite V] (hd : 4 ≤ d)
+  (hr : ∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1) (hn : ∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ z, f z = j)
+  (ha : 1 < {z | f z = f a}.ncard) {t : V} (ht : 2 ≤ f t ∧ f t ≤ d) (hat : (P285.layerGraph f).Adj a t) (htb : t ≠ b) :
+  P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d
+'P285.delete_with_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.delete_wing {V : Type} {f : V → ℕ} {a : V} {d w i : ℕ} [Finite V] (hd : 4 ≤ d) (hw : 64 ≤ w) (hi : 3 ≤ i)
+  (hj : i < d) (hr : ∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1)
+  (hm : ∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {z | f z = j}.ncard = P285.sizes w i j false) (hwg : f a + 1 = i ∨ i + 1 = f a)
+  (b : V) : P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d
+'P285.delete_wing' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.singleton_bridge {V : Type} {f : V → ℕ} {a b : V} (hab : f a + 1 = f b) (ha : {z | f z = f a}.ncard = 1)
+  (hb : {z | f z = f b}.ncard = 1) : (P285.layerGraph f).IsBridge s(a, b)
+'P285.singleton_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.delete_first_iff {V : Type} {f : V → ℕ} {a b : V} {d w i : ℕ} [Finite V] (hd : 4 ≤ d) (hw : 64 ≤ w) (hi : 3 ≤ i)
+  (hj : i < d) (hr : ∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1)
+  (hm : ∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {z | f z = j}.ncard = P285.sizes w i j false)
+  (hab : (P285.layerGraph f).Adj a b) :
+  (P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d ↔ ¬(P285.layerGraph f).IsBridge s(a, b)) ∧
+    (¬(P285.layerGraph f).IsBridge s(a, b) ↔ (f a + 1 = i ∨ i + 1 = f a) ∨ f b + 1 = i ∨ i + 1 = f b)
+'P285.delete_first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.delete_legal_of_first {V : Type} {d w i : ℕ} [Finite V] {G : SimpleGraph V} (hd : 4 ≤ d) (hw : 64 ≤ w) (hi : 3 ≤ i)
+  (hj : i < d) (hg : P285.realizes G d w i false) {e : Sym2 V} (he : e ∈ G.edgeSet) :
+  P285.admissible (G.deleteEdges {e}) d ↔ ¬G.IsBridge e
+'P285.delete_legal_of_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Audit 582a93f2e33ce6de76df5f959d505fac7c4956a12485494e369d80f82d23429c
+@P285.trees : {V : Type} → SimpleGraph V → Set (SimpleGraph V)
+@P285.tau : {V : Type} → SimpleGraph V → ℕ
+@P285.admissible : {V : Type} → SimpleGraph V → ℕ → Prop
+@P285.tau_mono : ∀ {V : Type} [Finite V] {G H : SimpleGraph V}, G ≤ H → P285.tau G ≤ P285.tau H
+'P285.tau_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.tau_strict : ∀ {V : Type} [Finite V] {G H : SimpleGraph V}, G < H → H.Connected → P285.tau G < P285.tau H
+'P285.tau_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.X : ℕ → ℕ
+P285.Y : ℕ → ℕ
+P285.u : ℕ → ℕ
+P285.v : ℕ → ℕ
+P285.D : ℕ → ℕ
+P285.first : ℕ → ℕ
+P285.second : ℕ → ℕ
+P285.sizes : ℕ → ℕ → ℕ → Bool → ℕ
+@P285.realizes : {V : Type} → SimpleGraph V → ℕ → ℕ → ℕ → Bool → Prop
+P285.Graph : ℕ → ℕ → Type
+P285.patternAt : (d w : ℕ) → P285.Graph d w → Bool → Prop
+P285.Goal285 : Prop
+@P285.wing_gap : ∀ {u v : ℕ}, u ≤ v → u * (v + 2) < (u + 1) * (v + 1)
+'P285.wing_gap' depends on axioms: [propext]
+@P285.wing_ge_second_iff : ∀ {a c u v : ℕ},
+  a + c = u + v →
+    1 ≤ u →
+      u ≤ v →
+        v ≤ u + 1 →
+          (u * (v + 2) ≤ (a + 1) * (c + 1) ↔
+            (a = u ∧ c = v ∨ a = v ∧ c = u) ∨ a = u - 1 ∧ c = v + 1 ∨ a = v + 1 ∧ c = u - 1)
+'P285.wing_ge_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_eq_max_iff : ∀ {a c u v : ℕ},
+  a + c = u + v → 1 ≤ u → u ≤ v → v ≤ u + 1 → ((a + 1) * (c + 1) = (u + 1) * (v + 1) ↔ a = u ∧ c = v ∨ a = v ∧ c = u)
+'P285.wing_eq_max_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_eq_second_iff : ∀ {a c u v : ℕ},
+  a + c = u + v →
+    1 ≤ u → u ≤ v → v ≤ u + 1 → ((a + 1) * (c + 1) = u * (v + 2) ↔ a = u - 1 ∧ c = v + 1 ∨ a = v + 1 ∧ c = u - 1)
+'P285.wing_eq_second_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_le_max : ∀ {a c u v : ℕ}, a + c = u + v → 1 ≤ u → u ≤ v → v ≤ u + 1 → (a + 1) * (c + 1) ≤ (u + 1) * (v + 1)
+'P285.wing_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_le_second : ∀ {a c u v : ℕ},
+  a + c = u + v → 1 ≤ u → u ≤ v → v ≤ u + 1 → (a + 1) * (c + 1) ≠ (u + 1) * (v + 1) → (a + 1) * (c + 1) ≤ u * (v + 2)
+'P285.wing_le_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_second_attained : ∀ {u : ℕ},
+  1 ≤ u → ∀ (v : ℕ), u - 1 + (v + 1) = u + v ∧ (u - 1 + 1) * (v + 1 + 1) = u * (v + 2)
+'P285.wing_second_attained' depends on axioms: [propext, Quot.sound]
+@P285.layerGraph : {V : Type} → (V → ℕ) → SimpleGraph V
+@P285.layerGraph_adj : ∀ {V : Type} {f : V → ℕ} {x y : V}, (P285.layerGraph f).Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x
+'P285.layerGraph_adj' depends on axioms: [propext, Quot.sound]
+@P285.bipartite_of_le_layerGraph : ∀ {V : Type} {H : SimpleGraph V} {f : V → ℕ}, H ≤ P285.layerGraph f → H.IsBipartite
+'P285.bipartite_of_le_layerGraph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.le_distance_layers : ∀ {V : Type} {G : SimpleGraph V},
+  G.Connected → G.IsBipartite → ∀ (s : V), G ≤ P285.layerGraph fun x => G.dist s x + 1
+'P285.le_distance_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.label_le_walk_length : ∀ {V : Type} {H : SimpleGraph V} {f : V → ℕ},
+  H ≤ P285.layerGraph f → ∀ {x y : V} (p : H.Walk x y), f y ≤ f x + p.length
+'P285.label_le_walk_length' depends on axioms: [propext, Quot.sound]
+@P285.label_le_dist : ∀ {V : Type} {H : SimpleGraph V} {f : V → ℕ},
+  H ≤ P285.layerGraph f → ∀ {x y : V}, H.Reachable x y → f y ≤ f x + H.dist x y
+'P285.label_le_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.admissible_between_layers : ∀ {V : Type} {G H : SimpleGraph V} {d : ℕ} {f : V → ℕ} [Finite V],
+  G.Connected → G.diam = d → G ≤ H → H ≤ P285.layerGraph f → ∀ {s t : V}, f s = 1 → f t = d + 1 → P285.admissible H d
+'P285.admissible_between_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.exists_layers : ∀ {V : Type} {G : SimpleGraph V} {d : ℕ} [Finite V],
+  P285.admissible G d →
+    ∃ f,
+      (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) ∧
+        {x | f x = 1}.ncard = 1 ∧
+          (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ x, f x = j) ∧
+            G ≤ P285.layerGraph f ∧ ∀ (H : SimpleGraph V), G ≤ H → H ≤ P285.layerGraph f → P285.admissible H d
+'P285.exists_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerGraph_dist_lt : ∀ {V : Type} {d : ℕ} {f : V → ℕ},
+  (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+    (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ x, f x = j) →
+      ∀ {x y : V}, f x < f y → (P285.layerGraph f).Reachable x y ∧ (P285.layerGraph f).dist x y = f y - f x
+'P285.layerGraph_dist_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerGraph_dist_eq : ∀ {V : Type} {d : ℕ} {f : V → ℕ},
+  2 ≤ d →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ x, f x = j) →
+        ∀ {x y : V}, f x = f y → x ≠ y → (P285.layerGraph f).Reachable x y ∧ (P285.layerGraph f).dist x y = 2
+'P285.layerGraph_dist_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerGraph_admissible : ∀ {V : Type} {d : ℕ} {f : V → ℕ} [Finite V],
+  2 ≤ d →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ x, f x = j) → P285.admissible (P285.layerGraph f) d
+'P285.layerGraph_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.exists_layer_labels : ∀ {d n : ℕ} (m : ℕ → ℕ),
+  ∑ k, m (↑k + 1) = n →
+    ∃ f, (∀ (x : Fin n), 1 ≤ f x ∧ f x ≤ d + 1) ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {x | f x = j}.ncard = m j
+'P285.exists_layer_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.template_positive : ∀ {w i : ℕ}, 64 ≤ w → ∀ (j : ℕ) (b : Bool), 0 < P285.sizes w i j b
+'P285.template_positive' depends on axioms: [propext, Quot.sound]
+@P285.template_total : ∀ {d w i : ℕ}, 64 ≤ w → 3 ≤ i → i < d → ∀ (b : Bool), ∑ k, P285.sizes w i (↑k + 1) b = d + 1 + w
+'P285.template_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.exists_template_graph : ∀ {d w : ℕ},
+  4 ≤ d → 64 ≤ w → ∀ (b : Bool) (i : ℕ), 3 ≤ i → i < d → ∃ G, P285.admissible G d ∧ P285.realizes G d w i b
+'P285.exists_template_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.treeFinset : {V : Type} → [Finite V] → SimpleGraph V → Finset (SimpleGraph V)
+@P285.treeEdges : {V : Type} → [Finite V] → SimpleGraph V → Finset (Sym2 V)
+@P285.mem_treeFinset : ∀ {V : Type} [inst : Finite V] {G T : SimpleGraph V}, T ∈ P285.treeFinset G ↔ T ≤ G ∧ T.IsTree
+'P285.mem_treeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.mem_treeEdges : ∀ {V : Type} [inst : Finite V] {T : SimpleGraph V} {e : Sym2 V},
+  e ∈ P285.treeEdges T ↔ e ∈ T.edgeSet
+'P285.mem_treeEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.card_treeFinset : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V), (P285.treeFinset G).card = P285.tau G
+'P285.card_treeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.treeFinset_deleteEdge : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V) (e : Sym2 V),
+  P285.treeFinset (G.deleteEdges {e}) = {T ∈ P285.treeFinset G | e ∉ T.edgeSet}
+'P285.treeFinset_deleteEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edgeLoss : {V : Type} → [Finite V] → SimpleGraph V → Sym2 V → ℕ
+@P285.tau_deleteEdge_add_loss : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V) (e : Sym2 V),
+  P285.tau (G.deleteEdges {e}) + P285.edgeLoss G e = P285.tau G
+'P285.tau_deleteEdge_add_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edgeLoss_eq : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V) (e : Sym2 V),
+  P285.edgeLoss G e = P285.tau G - P285.tau (G.deleteEdges {e})
+'P285.edgeLoss_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edgeLoss_pos : ∀ {V : Type} [inst : Finite V] {G : SimpleGraph V},
+  G.Connected → ∀ {e : Sym2 V}, e ∈ G.edgeSet → 0 < P285.edgeLoss G e
+'P285.edgeLoss_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedTrees : {V : Type} → [Finite V] → {R : Type} → [CommSemiring R] → SimpleGraph V → (Sym2 V → R) → R
+@P285.weightedTrees_one : ∀ {V : Type} [inst : Finite V] {R : Type} [inst_1 : CommSemiring R] (G : SimpleGraph V),
+  (P285.weightedTrees G fun x => 1) = ↑(P285.tau G)
+'P285.weightedTrees_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedTrees_single : ∀ {V : Type} [inst : Finite V] {R : Type} [inst_1 : CommSemiring R] (G : SimpleGraph V)
+  (e : Sym2 V) (x : R),
+  (P285.weightedTrees G fun f => if f = e then x else 1) = ↑(P285.tau (G.deleteEdges {e})) + ↑(P285.edgeLoss G e) * x
+'P285.weightedTrees_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.sum_edgeLoss : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V) (C : Finset (Sym2 V)),
+  ∑ e ∈ C, P285.edgeLoss G e = ∑ T ∈ P285.treeFinset G, (C ∩ P285.treeEdges T).card
+'P285.sum_edgeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedTrees_class : ∀ {V : Type} [inst : Finite V] {R : Type} [inst_1 : CommSemiring R] (G : SimpleGraph V)
+  (C : Finset (Sym2 V)) (x : R),
+  (P285.weightedTrees G fun e => if e ∈ C then x else 1) = ∑ T ∈ P285.treeFinset G, x ^ (C ∩ P285.treeEdges T).card
+'P285.weightedTrees_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edgeLoss_le_of_iso : ∀ {V : Type} [inst : Finite V] {W : Type} [inst_1 : Finite W] {G : SimpleGraph V}
+  {H : SimpleGraph W} (φ : G ≃g H) (e : Sym2 V), P285.edgeLoss G e ≤ P285.edgeLoss H (Sym2.map (⇑φ) e)
+'P285.edgeLoss_le_of_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edgeLoss_iso : ∀ {V : Type} [inst : Finite V] {W : Type} [inst_1 : Finite W] {G : SimpleGraph V}
+  {H : SimpleGraph W} (φ : G ≃g H) (e : Sym2 V), P285.edgeLoss G e = P285.edgeLoss H (Sym2.map (⇑φ) e)
+'P285.edgeLoss_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.class_edgeLoss : ∀ {V : Type} [inst : Finite V] (G : SimpleGraph V) (C : Finset (Sym2 V)) (e : Sym2 V),
+  (∀ f ∈ C, ∃ φ, Sym2.map (⇑φ) e = f) →
+    C.card * (P285.tau G - P285.tau (G.deleteEdges {e})) = ∑ T ∈ P285.treeFinset G, (C ∩ P285.treeEdges T).card
+'P285.class_edgeLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedTrees_class_firstOrder : ∀ {V : Type} [inst : Finite V] {R : Type} [inst_1 : CommSemiring R]
+  (G : SimpleGraph V) (C : Finset (Sym2 V)) (z : R),
+  z * z = 0 →
+    (P285.weightedTrees G fun e => if e ∈ C then 1 + z else 1) = ↑(P285.tau G) + ↑(∑ e ∈ C, P285.edgeLoss G e) * z
+'P285.weightedTrees_class_firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedTrees_orbit_firstOrder : ∀ {V : Type} [inst : Finite V] {R : Type} [inst_1 : CommSemiring R]
+  (G : SimpleGraph V) (C : Finset (Sym2 V)) (e : Sym2 V),
+  (∀ f ∈ C, ∃ φ, Sym2.map (⇑φ) e = f) →
+    ∀ (z : R),
+      z * z = 0 →
+        (P285.weightedTrees G fun f => if f ∈ C then 1 + z else 1) =
+          ↑(P285.tau G) + ↑(C.card * (P285.tau G - P285.tau (G.deleteEdges {e}))) * z
+'P285.weightedTrees_orbit_firstOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.consecutiveLayerOrbit : ∀ {V : Type} {G : SimpleGraph V} {f : V → ℕ},
+  (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+    ∀ {a b c d : V}, f a + 1 = f b → f a = f c → f b = f d → ∃ φ, Sym2.map ⇑φ s(a, b) = s(c, d)
+'P285.consecutiveLayerOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.det_mul_rect : ∀ {N E R : Type} [inst : Fintype N] [inst_1 : DecidableEq N] [inst_2 : Fintype E]
+  [inst_3 : CommRing R] (A : Matrix N E R) (B : Matrix E N R),
+  (A * B).det = ∑ p, (A.submatrix id p).det * ∏ i, B (p i) i
+'P285.det_mul_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.inj_minor : ∀ {N E R : Type} [inst : Fintype N] [inst_1 : DecidableEq N] [inst_2 : CommRing R] {A : Matrix N E R}
+  {p : N → E}, (A.submatrix id p).det ≠ 0 → Function.Injective p
+'P285.inj_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fiber_minor : ∀ {N E R : Type} [inst : Fintype N] [inst_1 : DecidableEq N] [inst_2 : Fintype E]
+  [inst_3 : DecidableEq E] [inst_4 : CommRing R] (A : Matrix N E R) (B : Matrix E N R) (q : N → E),
+  Function.Injective q →
+    ∑ p with Finset.image p Finset.univ = Finset.image q Finset.univ, (A.submatrix id p).det * ∏ i, B (p i) i =
+      (A.submatrix id q).det * (B.submatrix q id).det
+'P285.fiber_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.gram_unit_minors : ∀ {N E R : Type} [inst : Fintype N] [inst_1 : DecidableEq N] [inst_2 : Fintype E]
+  [inst_3 : DecidableEq E] [inst_4 : CommRing R] {J : Type} (A : Matrix N E R) (w : E → R) (s : Finset J)
+  (C : J → Finset E),
+  Function.Injective C →
+    (∀ (p : N → E), (A.submatrix id p).det ≠ 0 → Finset.image p Finset.univ ∈ Finset.image C s) →
+      (∀ j ∈ s, ∃ q, Function.Injective q ∧ Finset.image q Finset.univ = C j ∧ (A.submatrix id q).det ^ 2 = 1) →
+        (A * Matrix.of fun e i => w e * A i e).det = ∑ j ∈ s, ∏ e ∈ C j, w e
+'P285.gram_unit_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Away : {V : Type} → V → Type
+@P285.ends : {V : Type} → Sym2 V → V × V
+@P285.ends_spec : ∀ {V : Type} (e : Sym2 V), s((P285.ends e).1, (P285.ends e).2) = e
+'P285.ends_spec' depends on axioms: [Classical.choice]
+@P285.deltaAway : {V : Type} → [DecidableEq V] → (r : V) → V → P285.Away r → ℤ
+@P285.deltaAway_root : ∀ {V : Type} [inst : DecidableEq V] (r : V), P285.deltaAway r r = 0
+'P285.deltaAway_root' depends on axioms: [propext, Quot.sound]
+@P285.signedInc : {V : Type} → [DecidableEq V] → SimpleGraph V → (r : V) → Matrix (P285.Away r) (Sym2 V) ℤ
+@P285.signedInc_col : ∀ {V : Type} [inst : DecidableEq V] {G : SimpleGraph V} {x y : V} (r : V),
+  G.Adj x y →
+    (P285.signedInc G r).col s(x, y) = P285.deltaAway r x - P285.deltaAway r y ∨
+      (P285.signedInc G r).col s(x, y) = P285.deltaAway r y - P285.deltaAway r x
+'P285.signedInc_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.minor_unit : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {G T : SimpleGraph V} {r : V}
+  {q : P285.Away r → Sym2 V},
+  T.Connected →
+    T ≤ G → Finset.image q Finset.univ = P285.treeEdges T → ((P285.signedInc G r).submatrix id q).det ^ 2 = 1
+'P285.minor_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.minor_connected : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {G T : SimpleGraph V} {r : V}
+  {q : P285.Away r → Sym2 V},
+  Finset.image q Finset.univ = P285.treeEdges T → ((P285.signedInc G r).submatrix id q).det ≠ 0 → T.Connected
+'P285.minor_connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.away_card : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] (r : V),
+  Fintype.card (P285.Away r) + 1 = Fintype.card V
+'P285.away_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.treeEdges_card : ∀ {V : Type} [inst : Fintype V] (T : SimpleGraph V),
+  Nat.card ↑T.edgeSet = (P285.treeEdges T).card
+'P285.treeEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.minor_only_tree : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {G : SimpleGraph V} {r : V}
+  {q : P285.Away r → Sym2 V},
+  ((P285.signedInc G r).submatrix id q).det ≠ 0 →
+    Finset.image q Finset.univ ∈ Finset.image P285.treeEdges (P285.treeFinset G)
+'P285.minor_only_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.tree_minor_exists : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {G T : SimpleGraph V} (r : V),
+  T.IsTree →
+    T ≤ G →
+      ∃ q,
+        Function.Injective q ∧
+          Finset.image q Finset.univ = P285.treeEdges T ∧ ((P285.signedInc G r).submatrix id q).det ^ 2 = 1
+'P285.tree_minor_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.incidenceR : {V : Type} →
+  [DecidableEq V] → (R : Type) → [CommRing R] → SimpleGraph V → (r : V) → Matrix (P285.Away r) (Sym2 V) R
+@P285.gram_tree : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type} [inst_2 : CommRing R]
+  (G : SimpleGraph V) (r : V) (w : Sym2 V → R),
+  (P285.incidenceR R G r * Matrix.of fun e i => w e * P285.incidenceR R G r i e).det = P285.weightedTrees G w
+'P285.gram_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.signedInc_zero : ∀ {V : Type} [inst : DecidableEq V] {G : SimpleGraph V} {r : V} (i : P285.Away r) {e : Sym2 V},
+  e ∉ G.incidenceSet ↑i → P285.signedInc G r i e = 0
+'P285.signedInc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.signedInc_square : ∀ {V : Type} [inst : DecidableEq V] {G : SimpleGraph V} {r : V} (i : P285.Away r) {e : Sym2 V},
+  e ∈ G.incidenceSet ↑i → P285.signedInc G r i e * P285.signedInc G r i e = 1
+'P285.signedInc_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.signedInc_cross : ∀ {V : Type} [inst : DecidableEq V] {G : SimpleGraph V} {r : V} (i j : P285.Away r),
+  G.Adj ↑i ↑j → P285.signedInc G r i s(↑i, ↑j) * P285.signedInc G r j s(↑i, ↑j) = -1
+'P285.signedInc_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedLap : {V : Type} →
+  [DecidableEq V] → [Fintype V] → {R : Type} → [CommRing R] → SimpleGraph V → (Sym2 V → R) → Matrix V V R
+@P285.weightedDegree_incidence : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type}
+  [inst_2 : CommRing R] (G : SimpleGraph V) (w : Sym2 V → R) (x : V),
+  (∑ z, if G.Adj x z then w s(x, z) else 0) = ∑ e with e ∈ G.incidenceSet x, w e
+'P285.weightedDegree_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weightedLap_gram : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type} [inst_2 : CommRing R]
+  (G : SimpleGraph V) (r : V) (w : Sym2 V → R),
+  ((P285.weightedLap G w).submatrix (fun i => ↑i) fun i => ↑i) =
+    P285.incidenceR R G r * Matrix.of fun e i => w e * P285.incidenceR R G r i e
+'P285.weightedLap_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_matrix_tree : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type} [inst_2 : CommRing R]
+  (G : SimpleGraph V) (r : V) (w : Sym2 V → R),
+  ((P285.weightedLap G w).submatrix (fun i => ↑i) fun i => ↑i).det = P285.weightedTrees G w
+'P285.weighted_matrix_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_matrix_tree_one : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type}
+  [inst_2 : CommRing R] (G : SimpleGraph V) (r : V),
+  ((P285.weightedLap G fun x => 1).submatrix (fun i => ↑i) fun i => ↑i).det = ↑(P285.tau G)
+'P285.weighted_matrix_tree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_matrix_tree_single : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type}
+  [inst_2 : CommRing R] (G : SimpleGraph V) (r : V) (e : Sym2 V) (x : R),
+  ((P285.weightedLap G fun f => if f = e then x else 1).submatrix (fun i => ↑i) fun i => ↑i).det =
+    ↑(P285.tau (G.deleteEdges {e})) + ↑(P285.edgeLoss G e) * x
+'P285.weighted_matrix_tree_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_matrix_tree_orbit : ∀ {V : Type} [inst : DecidableEq V] [inst_1 : Fintype V] {R : Type}
+  [inst_2 : CommRing R] (G : SimpleGraph V) (r : V) (C : Finset (Sym2 V)) (e : Sym2 V),
+  (∀ f ∈ C, ∃ φ, Sym2.map (⇑φ) e = f) →
+    ∀ (z : R),
+      z * z = 0 →
+        ((P285.weightedLap G fun f => if f ∈ C then 1 + z else 1).submatrix (fun i => ↑i) fun i => ↑i).det =
+          ↑(P285.tau G) + ↑(C.card * (P285.tau G - P285.tau (G.deleteEdges {e}))) * z
+'P285.weighted_matrix_tree_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.splitH4 : ℕ → ℕ → ℕ
+P285.splitS : ℕ → ℕ → ℕ → ℕ → ℕ
+@P285.split_gap : ∀ {t b X Y u v : ℕ},
+  t + b = X + Y →
+    32 ≤ Y → Y ≤ X → X ≤ Y + 1 → u + v = X → u ≤ v → v ≤ u + 1 → t ≠ X → P285.splitH4 t b < 4 * P285.splitS u v X Y
+'P285.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_center : ∀ {X Y u v : ℕ}, u + v = X → u ≤ v → 4 * P285.splitS u v X Y ≤ P285.splitH4 X Y
+'P285.split_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_near_center : ∀ {X Y u v : ℕ},
+  32 ≤ Y → Y ≤ X → u + v = X → u ≤ v → v ≤ u + 1 → 99 * P285.splitH4 X Y < 400 * P285.splitS u v X Y
+'P285.split_near_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_max : ∀ {t b X Y u v : ℕ},
+  t + b = X + Y → 32 ≤ Y → Y ≤ X → X ≤ Y + 1 → u + v = X → u ≤ v → v ≤ u + 1 → P285.splitH4 t b ≤ P285.splitH4 X Y
+'P285.split_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_gap_w : ∀ {t w : ℕ},
+  64 ≤ w →
+    t ≤ w →
+      t ≠ (w + 1) / 2 →
+        P285.splitH4 t (w - t) < 4 * P285.splitS ((w + 1) / 2 / 2) (((w + 1) / 2 + 1) / 2) ((w + 1) / 2) (w / 2)
+'P285.split_gap_w' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.split_three_identity : ∀ (a b c : ℕ),
+  4 * ((a + 1) * (c + 1) * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b)) +
+      (a ^ 2 + c ^ 2) * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b) =
+    P285.splitH4 (a + c) b + 2 * a * c * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b)
+'P285.split_three_identity' depends on axioms: [propext]
+P285.split_three_le : ∀ (a b c : ℕ),
+  4 * ((a + 1) * (c + 1) * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b)) ≤ P285.splitH4 (a + c) b
+'P285.split_three_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_three_lt : ∀ {b X Y u v a c : ℕ},
+  a + c + b = X + Y →
+    32 ≤ Y →
+      Y ≤ X →
+        X ≤ Y + 1 →
+          u + v = X →
+            u ≤ v →
+              v ≤ u + 1 →
+                a + c ≠ X → (a + 1) * (c + 1) * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b) < P285.splitS u v X Y
+'P285.split_three_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.split_loss : ∀ {X Y u v : ℕ},
+  u + v = X → u ≤ v → v ≤ u + 1 → P285.splitH4 X Y ≤ 4 * P285.splitS u v X Y + 9 * (Y + 1) * ((Y + 2) ^ X * (X + 2) ^ Y)
+'P285.split_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerSize : {V : Type} → (V → ℕ) → ℕ → ℕ
+P285.ValidProfile : ℕ → ℕ → (ℕ → ℕ) → Prop
+@P285.layerSize_sum : ∀ {V : Type} {d : ℕ} [Finite V] {f : V → ℕ},
+  (∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1) → ∑ j ∈ Finset.Icc 1 (d + 1), P285.layerSize f j = Nat.card V
+'P285.layerSize_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.validProfile_of_labels : ∀ {d w : ℕ} {f : Fin (d + 1 + w) → ℕ},
+  (∀ (z : Fin (d + 1 + w)), 1 ≤ f z ∧ f z ≤ d + 1) →
+    {z | f z = 1}.ncard = 1 → (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ z, f z = j) → P285.ValidProfile d w (P285.layerSize f)
+'P285.validProfile_of_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.ValidProfile.excess_sum : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m → ∑ j ∈ Finset.Icc 1 (d + 1), (m j - 1) = w
+'P285.ValidProfile.excess_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.fullProd : ℕ → (ℕ → ℕ) → ℕ
+P285.excessProd : ℕ → (ℕ → ℕ) → ℕ
+@P285.fullProd_eq_excessProd : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m → m (d + 1) = 1 → P285.fullProd d m = P285.excessProd d fun j => m j - 1
+'P285.fullProd_eq_excessProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.appendLayer : ℕ → (ℕ → ℕ) → ℕ → ℕ
+@P285.appendLayer_last : ∀ {d : ℕ} {m : ℕ → ℕ}, P285.appendLayer d m (d + 1 + 1) = 1
+'P285.appendLayer_last' does not depend on any axioms
+@P285.appendLayer_old : ∀ {d : ℕ} {m : ℕ → ℕ} {j : ℕ}, j ≤ d + 1 → P285.appendLayer d m j = m j
+'P285.appendLayer_old' depends on axioms: [propext, Quot.sound]
+@P285.ValidProfile.append : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m → P285.ValidProfile (d + 1) w (P285.appendLayer d m)
+'P285.ValidProfile.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_append : ∀ {d : ℕ} {m : ℕ → ℕ},
+  1 ≤ d →
+    P285.fullProd (d + 1) (P285.appendLayer d m) =
+      (m 2 ^ (m 1 - 1) * ∏ j ∈ Finset.Icc 2 d, m j * (m (j - 1) + m (j + 1)) ^ (m j - 1)) *
+        (m (d + 1) * (m d + 1) ^ (m (d + 1) - 1))
+'P285.fullProd_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_append_ge : ∀ {d : ℕ} {m : ℕ → ℕ},
+  1 ≤ d → 2 ≤ m (d + 1) → 2 * P285.fullProd d m ≤ P285.fullProd (d + 1) (P285.appendLayer d m)
+'P285.fullProd_append_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_append_identity : ∀ {d : ℕ} {m : ℕ → ℕ},
+  1 ≤ d →
+    P285.fullProd (d + 1) (P285.appendLayer d m) * m d ^ (m (d + 1) - 1) =
+      P285.fullProd d m * (m (d + 1) * (m d + 1) ^ (m (d + 1) - 1))
+'P285.fullProd_append_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.InThree : ℕ → ℕ → (ℕ → ℕ) → Prop
+@P285.sum_three : ∀ {d i : ℕ} {x : ℕ → ℕ},
+  2 ≤ i → i ≤ d → P285.InThree d i x → ∑ j ∈ Finset.Icc 1 (d + 1), x j = x (i - 1) + x (i + 1) + x i
+'P285.sum_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.excessProd_three : ∀ {d i : ℕ} {x : ℕ → ℕ},
+  3 ≤ i →
+    i < d →
+      P285.InThree d i x →
+        P285.excessProd d x =
+          (x (i - 1) + 1) * (x (i + 1) + 1) * (x i + 1) *
+            ((x i + 2) ^ (x (i - 1) + x (i + 1)) * (x (i - 1) + x (i + 1) + 2) ^ x i)
+'P285.excessProd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_three : ∀ {d w i a b c : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m →
+    m (d + 1) = 1 →
+      3 ≤ i →
+        i < d →
+          (P285.InThree d i fun j => m j - 1) →
+            m (i - 1) = a + 1 →
+              m i = b + 1 →
+                m (i + 1) = c + 1 →
+                  P285.fullProd d m = (a + 1) * (c + 1) * (b + 1) * ((b + 2) ^ (a + c) * (a + c + 2) ^ b)
+'P285.fullProd_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_three_lt : ∀ {d w i : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m →
+    m (d + 1) = 1 →
+      64 ≤ w →
+        3 ≤ i →
+          i < d →
+            (P285.InThree d i fun j => m j - 1) →
+              m (i - 1) - 1 + (m (i + 1) - 1) ≠ P285.X w → P285.fullProd d m < P285.second w
+'P285.fullProd_three_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_lt_of_last : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m →
+    1 ≤ d →
+      2 ≤ m (d + 1) →
+        P285.first w < 2 * P285.second w →
+          (∀ (m' : ℕ → ℕ),
+              P285.ValidProfile (d + 1) w m' → m' (d + 1 + 1) = 1 → P285.fullProd (d + 1) m' ≤ P285.first w) →
+            P285.fullProd d m < P285.second w
+'P285.fullProd_lt_of_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_template : ∀ {d w i : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m →
+    64 ≤ w →
+      3 ≤ i →
+        i < d →
+          ∀ (runner : Bool),
+            (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → m j = P285.sizes w i j runner) →
+              P285.fullProd d m = if runner = true then P285.second w else P285.first w
+'P285.fullProd_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullProd_template_labels : ∀ {d w i : ℕ} {f : Fin (d + 1 + w) → ℕ},
+  64 ≤ w →
+    3 ≤ i →
+      i < d →
+        ∀ (runner : Bool),
+          (∀ (z : Fin (d + 1 + w)), 1 ≤ f z ∧ f z ≤ d + 1) →
+            (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {z | f z = j}.ncard = P285.sizes w i j runner) →
+              P285.fullProd d (P285.layerSize f) = if runner = true then P285.second w else P285.first w
+'P285.fullProd_template_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.det_layer_blocks : ∀ {V I R : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype I]
+  [inst_3 : DecidableEq I] [inst_4 : CommRing R] (D : Matrix V V R) (d : Matrix I I R) (U : Matrix V I R)
+  (B : Matrix I V R), D * U = U * d → (D - U * B).det * d.det = D.det * (d - B * U).det
+'P285.det_layer_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerBlock : {V I R : Type} → [DecidableEq V] → [CommRing R] → (V → I) → (I → R) → Matrix I I R → Matrix V V R
+@P285.layerQuotient : {I R : Type} → [DecidableEq I] → [CommRing R] → (I → ℕ) → (I → R) → Matrix I I R → Matrix I I R
+@P285.layerBlock_det : ∀ {V I R : Type} [inst : Fintype V] [inst_1 : DecidableEq V] [inst_2 : Fintype I]
+  [inst_3 : DecidableEq I] [inst_4 : CommRing R] [IsDomain R] (f : V → I) (m : I → ℕ) (D : I → R) (A : Matrix I I R),
+  (∀ (i : I), {x | f x = i}.card = m i) →
+    (∀ (i : I), 0 < m i) →
+      (∀ (i : I), D i ≠ 0) → (P285.layerBlock f D A).det = (∏ i, D i ^ (m i - 1)) * (P285.layerQuotient m D A).det
+'P285.layerBlock_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.pathMinor : {R : Type} → [CommRing R] → {d : ℕ} → (Fin d → R) → (Fin d → R) → Matrix (Fin d) (Fin d) R
+@P285.pathMinor_det : ∀ {R : Type} [inst : CommRing R] {d : ℕ} (a b : Fin d → R),
+  (∀ (i : Fin d), ↑i + 1 = d → b i = 0) → (P285.pathMinor a b).det = ∏ i, a i
+'P285.pathMinor_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerWeight : {R : Type} → [CommRing R] → (ℕ → R) → ℕ → ℕ → R
+@P285.layerDegree : {R : Type} → [CommRing R] → (ℕ → ℕ) → (ℕ → R) → ℕ → R
+@P285.quotient_path_det : ∀ {R : Type} [inst : CommRing R] {d : ℕ} (m : ℕ → ℕ) (t : ℕ → R),
+  m (d + 2) = 0 →
+    (P285.layerQuotient (fun i => m (↑i + 2)) (fun i => P285.layerDegree m t (↑i + 2))
+          (Matrix.of fun i j => P285.layerWeight t (↑i + 2) (↑j + 2))).det =
+      ∏ i, ↑(m (↑i + 1)) * t (↑i + 1)
+'P285.quotient_path_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerWeight_entry : ∀ {V R : Type} [inst : CommRing R] {G : SimpleGraph V} {f : V → ℕ} {w : Sym2 V → R}
+  {t : ℕ → R},
+  (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+    (∀ (x y : V), f x + 1 = f y → w s(x, y) = t (f x)) →
+      ∀ (x y : V), (if G.Adj x y then w s(x, y) else 0) = P285.layerWeight t (f x) (f y)
+'P285.layerWeight_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layer_card : ∀ {V : Type} [inst : Fintype V] {f : V → ℕ} {m : ℕ → ℕ},
+  (∀ (j : ℕ), {x | f x = j}.ncard = m j) → ∀ (j : ℕ), {x | f x = j}.card = m j
+'P285.layer_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.layerDegree_sum : ∀ {V R : Type} [inst : Fintype V] [inst_1 : CommRing R] {f : V → ℕ} {m : ℕ → ℕ},
+  (∀ (j : ℕ), {x | f x = j}.ncard = m j) →
+    ∀ (t : ℕ → R) {i : ℕ}, 1 ≤ i → ∑ x, P285.layerWeight t i (f x) = P285.layerDegree m t i
+'P285.layerDegree_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_layer_product : ∀ {V R : Type} [inst : Fintype V] [DecidableEq V] [inst_2 : CommRing R] {d : ℕ}
+  {G : SimpleGraph V} {f : V → ℕ} {m : ℕ → ℕ} {w : Sym2 V → R} {t : ℕ → R} [IsDomain R] (r : V),
+  (∀ (x : V), f x = 1 ↔ x = r) →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+        (∀ (j : ℕ), {x | f x = j}.ncard = m j) →
+          (∀ (j : ℕ), 2 ≤ j → j ≤ d + 1 → 0 < m j) →
+            (∀ (x y : V), f x + 1 = f y → w s(x, y) = t (f x)) →
+              (∀ (j : ℕ), 2 ≤ j → j ≤ d + 1 → P285.layerDegree m t j ≠ 0) →
+                P285.weightedTrees G w =
+                  (∏ i, P285.layerDegree m t (↑i + 2) ^ (m (↑i + 2) - 1)) * ∏ i, ↑(m (↑i + 1)) * t (↑i + 1)
+'P285.weighted_layer_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.weighted_layer_product_Icc : ∀ {V R : Type} [inst : Fintype V] [DecidableEq V] [inst_2 : CommRing R] {d : ℕ}
+  {G : SimpleGraph V} {f : V → ℕ} {m : ℕ → ℕ} {w : Sym2 V → R} {t : ℕ → R} [IsDomain R] (r : V),
+  (∀ (x : V), f x = 1 ↔ x = r) →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+        (∀ (j : ℕ), {x | f x = j}.ncard = m j) →
+          (∀ (j : ℕ), 2 ≤ j → j ≤ d + 1 → 0 < m j) →
+            (∀ (x y : V), f x + 1 = f y → w s(x, y) = t (f x)) →
+              (∀ (j : ℕ), 2 ≤ j → j ≤ d + 1 → P285.layerDegree m t j ≠ 0) →
+                P285.weightedTrees G w =
+                  (∏ j ∈ Finset.Icc 2 (d + 1), P285.layerDegree m t j ^ (m j - 1)) * ∏ j ∈ Finset.Icc 1 d, ↑(m j) * t j
+'P285.weighted_layer_product_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.tau_eq_fullProd : ∀ {V : Type} [Finite V] {G : SimpleGraph V} {f : V → ℕ} {d w : ℕ},
+  1 ≤ d →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+        P285.ValidProfile d w (P285.layerSize f) → P285.tau G = P285.fullProd d (P285.layerSize f)
+'P285.tau_eq_fullProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Rate : Polynomial ℚ → ℚ → Prop
+@P285.Rate.mul : ∀ {p q : Polynomial ℚ} {a b : ℚ}, P285.Rate p a → P285.Rate q b → P285.Rate (p * q) (a + b)
+'P285.Rate.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Rate.pow : ∀ {p : Polynomial ℚ} {a : ℚ}, P285.Rate p a → ∀ (n : ℕ), P285.Rate (p ^ n) (↑n * a)
+'P285.Rate.pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Rate.prod : ∀ {I : Type} (s : Finset I) (p : I → Polynomial ℚ) (a : I → ℚ),
+  (∀ i ∈ s, P285.Rate (p i) (a i)) → P285.Rate (∏ i ∈ s, p i) (∑ i ∈ s, a i)
+'P285.Rate.prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.markAt : ℕ → ℕ → Polynomial ℚ
+P285.markAt_eval : ∀ (j i : ℕ), Polynomial.eval 1 (P285.markAt j i) = 1
+'P285.markAt_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.markAt_rate : ∀ (m : ℕ → ℕ) (j i : ℕ), P285.Rate (↑(m i) * P285.markAt j i) (if i = j then 1 else 0)
+'P285.markAt_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Dunit : (ℕ → ℕ) → ℕ → ℚ
+P285.markAt_degree_eval : ∀ (m : ℕ → ℕ) (j i : ℕ),
+  Polynomial.eval 1 (P285.layerDegree m (P285.markAt j) i) = P285.Dunit m i
+'P285.markAt_degree_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.markAt_degree_rate : ∀ (m : ℕ → ℕ) (j i : ℕ),
+  1 ≤ j →
+    P285.Dunit m i ≠ 0 →
+      P285.Rate (P285.layerDegree m (P285.markAt j) i)
+        ((if i = j then ↑(m (j + 1)) / P285.Dunit m j else 0) + if i = j + 1 then ↑(m j) / P285.Dunit m (j + 1) else 0)
+'P285.markAt_degree_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Dunit_ne : ∀ {m : ℕ → ℕ} {d j : ℕ},
+  1 ≤ j → j ≤ d → (∀ (i : ℕ), 1 ≤ i → i ≤ d + 1 → 1 ≤ m i) → ∀ (i : ℕ), 1 ≤ i → i ≤ d + 1 → P285.Dunit m i ≠ 0
+'P285.Dunit_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.interfaceRate : (ℕ → ℕ) → ℕ → ℚ
+@P285.markAt_product_rate : ∀ {m : ℕ → ℕ} {d j : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      m 1 = 1 →
+        (∀ (i : ℕ), 1 ≤ i → i ≤ d + 1 → 1 ≤ m i) →
+          P285.Rate
+            ((∏ i ∈ Finset.Icc 2 (d + 1), P285.layerDegree m (P285.markAt j) i ^ (m i - 1)) *
+              ∏ i ∈ Finset.Icc 1 d, ↑(m i) * P285.markAt j i)
+            (P285.interfaceRate m j)
+'P285.markAt_product_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interfaceEdges : {V : Type} → [Fintype V] → [DecidableEq V] → (V → ℕ) → ℕ → Finset (Sym2 V)
+@P285.interfaceEdges_card : ∀ {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] (f : V → ℕ) (j : ℕ),
+  (P285.interfaceEdges f j).card = P285.layerSize f j * P285.layerSize f (j + 1)
+'P285.interfaceEdges_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interfaceEdges_mem : ∀ {j : ℕ} {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {f : V → ℕ} {x y : V},
+  f x + 1 = f y → (s(x, y) ∈ P285.interfaceEdges f j ↔ f x = j)
+'P285.interfaceEdges_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interfaceEdges_orbit : ∀ {j : ℕ} {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  {f : V → ℕ},
+  (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+    ∀ {x y : V}, f x = j → f y = j + 1 → ∀ e ∈ P285.interfaceEdges f j, ∃ φ, Sym2.map ⇑φ s(x, y) = e
+'P285.interfaceEdges_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.markedTreeSum : {W : Type} → [Finite W] → SimpleGraph W → Finset (Sym2 W) → Polynomial ℚ
+@P285.markedTreeSum_eval : ∀ {V : Type} [inst : Fintype V] (G : SimpleGraph V) (C : Finset (Sym2 V)),
+  Polynomial.eval 1 (P285.markedTreeSum G C) = ↑(P285.tau G)
+'P285.markedTreeSum_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.markedTreeSum_derivative : ∀ {V : Type} [inst : Fintype V] (G : SimpleGraph V) (C : Finset (Sym2 V)) (e : Sym2 V),
+  (∀ f ∈ C, ∃ φ, Sym2.map (⇑φ) e = f) →
+    Polynomial.eval 1 (Polynomial.derivative (P285.markedTreeSum G C)) = ↑C.card * ↑(P285.edgeLoss G e)
+'P285.markedTreeSum_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.markedTreeSum_rate : ∀ {d j : ℕ} {V : Type} [inst : Fintype V] [inst_1 : DecidableEq V] {G : SimpleGraph V}
+  {f : V → ℕ} {k : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+        (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+          P285.ValidProfile d k (P285.layerSize f) →
+            P285.Rate (P285.markedTreeSum G (P285.interfaceEdges f j)) (P285.interfaceRate (P285.layerSize f) j)
+'P285.markedTreeSum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interface_loss_count : ∀ {d j : ℕ} {V : Type} [inst : Fintype V] [DecidableEq V] {G : SimpleGraph V} {f : V → ℕ}
+  {k : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+        (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+          P285.ValidProfile d k (P285.layerSize f) →
+            ∀ {x y : V},
+              f x = j →
+                f y = j + 1 →
+                  ↑(P285.layerSize f j) * ↑(P285.layerSize f (j + 1)) * ↑(P285.edgeLoss G s(x, y)) =
+                    ↑(P285.tau G) * P285.interfaceRate (P285.layerSize f) j
+'P285.interface_loss_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.deletionRatio : (ℕ → ℕ) → ℕ → ℚ
+@P285.deletionRatio_mul : ∀ {m : ℕ → ℕ} {d j : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      (∀ (i : ℕ), 1 ≤ i → i ≤ d + 1 → 1 ≤ m i) → ↑(m j) * ↑(m (j + 1)) * P285.deletionRatio m j = P285.interfaceRate m j
+'P285.deletionRatio_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.tau_pos_of_profile : ∀ {d : ℕ} {V : Type} [Fintype V] {G : SimpleGraph V} {f : V → ℕ} {k : ℕ},
+  1 ≤ d →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+        P285.ValidProfile d k (P285.layerSize f) → 0 < P285.tau G
+'P285.tau_pos_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interface_loss_ratio : ∀ {d j : ℕ} {V : Type} [Fintype V] [DecidableEq V] {G : SimpleGraph V} {f : V → ℕ} {k : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+        (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+          P285.ValidProfile d k (P285.layerSize f) →
+            ∀ {x y : V},
+              f x = j →
+                f y = j + 1 →
+                  1 - ↑(P285.tau (G.deleteEdges {s(x, y)})) / ↑(P285.tau G) = P285.deletionRatio (P285.layerSize f) j
+'P285.interface_loss_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.interface_bridge_loss : ∀ {d j : ℕ} {V : Type} [Fintype V] [DecidableEq V] {G : SimpleGraph V} {f : V → ℕ}
+  {k : ℕ},
+  1 ≤ j →
+    j ≤ d →
+      (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+        (∀ (x y : V), G.Adj x y ↔ f x + 1 = f y ∨ f y + 1 = f x) →
+          P285.ValidProfile d k (P285.layerSize f) →
+            ∀ {x y : V},
+              f x = j →
+                f y = j + 1 →
+                  P285.layerSize f j = 1 → P285.layerSize f (j + 1) = 1 → P285.tau (G.deleteEdges {s(x, y)}) = 0
+'P285.interface_bridge_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.count : {α : Type u_1} → Finset α → (α → ℕ) → ℕ
+@P285.Balance.mass : {α : Type u_1} → Finset α → (α → ℕ) → ℝ
+@P285.Balance.sizes : {α : Type u_1} → Finset α → (α → ℕ) → ℝ
+@P285.Balance.missing : {α : Type u_1} → {β : Type u_2} → Finset α → Finset β → (α → ℕ) → (β → ℕ) → (α → β → Bool) → ℝ
+@P285.Balance.powers : {α : Type u_1} → {β : Type u_2} → Finset α → Finset β → (α → ℕ) → (β → ℕ) → (α → β → Bool) → ℝ
+@P285.Balance.phi : {α : Type u_1} → {β : Type u_2} → Finset α → Finset β → (α → ℕ) → (β → ℕ) → (α → β → Bool) → ℝ
+@P285.Balance.degreeTwo : {α : Type u_1} → {β : Type u_2} → Finset α → Finset β → (α → β → Bool) → Prop
+@P285.Balance.mass_nonneg : ∀ {α : Type u_1} (s : Finset α) (x : α → ℕ), 0 ≤ P285.Balance.mass s x
+'P285.Balance.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.sizes_nonneg : ∀ {α : Type u_1} (s : Finset α) (x : α → ℕ), 0 ≤ P285.Balance.sizes s x
+'P285.Balance.sizes_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.missing_nonneg : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool), 0 ≤ P285.Balance.missing s t x y R
+'P285.Balance.missing_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.powers_nonneg : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool), 0 ≤ P285.Balance.powers s t x y R
+'P285.Balance.powers_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.missing_comm : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool), P285.Balance.missing s t x y R = P285.Balance.missing t s y x (flip R)
+'P285.Balance.missing_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.missing_sum : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool),
+  P285.Balance.missing s t x y R =
+    ∑ i ∈ s, ↑(x i) * (P285.Balance.mass t y - P285.Balance.mass ({x ∈ t | R i x = true}) y)
+'P285.Balance.missing_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.pow_tangent : ∀ {a b : ℝ} (n : ℕ), 0 ≤ a → 0 < b → a ^ n ≤ b ^ n * Real.exp (↑n * ((a - b) / b))
+'P285.Balance.pow_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.half_bound : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool),
+  P285.Balance.powers s t x y R ≤
+    (P285.Balance.mass t y + 2) ^ P285.Balance.count s x *
+      Real.exp (-P285.Balance.missing s t x y R / (P285.Balance.mass t y + 2))
+'P285.Balance.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.bound8 : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool),
+  P285.Balance.phi s t x y R ≤
+    (P285.Balance.mass t y + 2) ^ P285.Balance.count s x * (P285.Balance.mass s x + 2) ^ P285.Balance.count t y *
+        Real.exp
+          (-(1 / (P285.Balance.mass t y + 2) + 1 / (P285.Balance.mass s x + 2)) * P285.Balance.missing s t x y R) *
+      (P285.Balance.sizes s x * P285.Balance.sizes t y)
+'P285.Balance.bound8' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.bound9 : ∀ {p q w : ℝ} {m n : ℕ},
+  p = ↑m →
+    q = ↑n →
+      p + q = w →
+        0 < w →
+          (q + 2) ^ m * (p + 2) ^ n ≤ (2 + 2 * p * q / w) ^ (m + n) ∧
+            (2 + 2 * p * q / w) ^ (m + n) ≤ (w / 2 + 2) ^ (m + n) * Real.exp (-(p - q) ^ 2 / (w + 4))
+'P285.Balance.bound9' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.sizes_pow : ∀ {α : Type u_1} (s : Finset α) (x : α → ℕ),
+  P285.Balance.sizes s x ≤ 2 ^ P285.Balance.count s x
+'P285.Balance.sizes_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.sizes_two : ∀ {α : Type u_1} (s : Finset α) (x : α → ℕ),
+  s.card ≤ 2 → P285.Balance.sizes s x ≤ (P285.Balance.mass s x + 2) ^ 2 / 4
+'P285.Balance.sizes_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.sizes_excess : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool),
+  P285.Balance.degreeTwo t s (flip R) →
+    0 < P285.Balance.mass t y →
+      P285.Balance.sizes s x ≤
+        (P285.Balance.mass s x + 2) ^ 2 / 4 *
+          Real.exp (Real.log 2 * (P285.Balance.missing s t x y R / P285.Balance.mass t y))
+'P285.Balance.sizes_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.size_product : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool) {w : ℝ},
+  P285.Balance.mass s x + P285.Balance.mass t y = w →
+    0 < P285.Balance.mass s x →
+      0 < P285.Balance.mass t y →
+        P285.Balance.degreeTwo s t R →
+          P285.Balance.degreeTwo t s (flip R) →
+            P285.Balance.sizes s x * P285.Balance.sizes t y ≤
+              (w / 2 + 2) ^ 4 / 16 *
+                Real.exp
+                  (Real.log 2 * (1 / P285.Balance.mass s x + 1 / P285.Balance.mass t y) *
+                    P285.Balance.missing s t x y R)
+'P285.Balance.size_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.small_colour : ∀ {p q w B Φ A E : ℝ} {l : ℕ},
+  0 ≤ p →
+    0 ≤ q →
+      p + q = w →
+        64 ≤ w →
+          0 ≤ B →
+            0 ≤ A →
+              0 ≤ E →
+                (1 - 2 / w) * (w / 2) ^ 3 / 4 * (w / 2 + 2) ^ l ≤ Φ →
+                  Φ ≤ B * Real.exp (-(1 / (q + 2) + 1 / (p + 2)) * E) * A →
+                    B ≤ (2 + 2 * p * q / w) ^ l → A ≤ 2 ^ l → w / 8 < q
+'P285.Balance.small_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.joint : ∀ {p q w B Φ A E : ℝ} {l : ℕ},
+  q ≤ p →
+    0 < q →
+      p + q = w →
+        64 ≤ w →
+          0 ≤ A →
+            0 ≤ E →
+              (1 - 2 / w) * (w / 2) ^ 3 / 4 * (w / 2 + 2) ^ l ≤ Φ →
+                Φ ≤ B * Real.exp (-(1 / (q + 2) + 1 / (p + 2)) * E) * A →
+                  B ≤ (w / 2 + 2) ^ l * Real.exp (-(p - q) ^ 2 / (w + 4)) →
+                    A ≤ (w / 2 + 2) ^ 4 / 16 * Real.exp (Real.log 2 * (1 / p + 1 / q) * E) →
+                      w / (w + 4) * ((p - q) / w) ^ 2 + (q / (q + 2) - Real.log 2) * (E / (p * q)) ≤
+                        1 / w * Real.log (w / 8 * (1 + 4 / w) ^ 4 / (1 - 2 / w))
+'P285.Balance.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.balance10 : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool) {w : ℝ},
+  64 ≤ w →
+    P285.Balance.mass s x + P285.Balance.mass t y = w →
+      P285.Balance.mass t y ≤ P285.Balance.mass s x →
+        P285.Balance.degreeTwo s t R →
+          P285.Balance.degreeTwo t s (flip R) →
+            (1 - 2 / w) * (w / 2) ^ 3 / 4 * (w / 2 + 2) ^ (P285.Balance.count s x + P285.Balance.count t y) ≤
+                P285.Balance.phi s t x y R →
+              w / 8 < P285.Balance.mass t y ∧
+                w / (w + 4) * ((P285.Balance.mass s x - P285.Balance.mass t y) / w) ^ 2 +
+                    (P285.Balance.mass t y / (P285.Balance.mass t y + 2) - Real.log 2) *
+                      (P285.Balance.missing s t x y R / (P285.Balance.mass s x * P285.Balance.mass t y)) ≤
+                  1 / w * Real.log (w / 8 * (1 + 4 / w) ^ 4 / (1 - 2 / w))
+'P285.Balance.balance10' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.missing_max : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool) {U : ℝ},
+  0 ≤ U →
+    (∀ i ∈ s, ↑(x i) ≤ U) →
+      P285.Balance.degreeTwo t s (flip R) →
+        P285.Balance.mass t y * (P285.Balance.mass s x - 2 * U) ≤ P285.Balance.missing s t x y R
+'P285.Balance.missing_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.missing_pair : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool) {i : α} {j : β}, i ∈ s → j ∈ t → ¬R i j = true → ↑(x i) * ↑(y j) ≤ P285.Balance.missing s t x y R
+'P285.Balance.missing_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.budget_log_two : Real.log 2 < 7 / 10
+'P285.budget_log_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_log_bound : ∀ {w : ℝ}, 64 ≤ w → 1 / w * Real.log (w / 8 * (1 + 4 / w) ^ 4 / (1 - 2 / w)) < 3 / 80
+'P285.budget_log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_round : ∀ {q : ℝ}, (∃ n, q = ↑n) → 128 / 5 < q → 26 ≤ q
+'P285.budget_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget10_11 : ∀ {p q w E : ℝ},
+  64 ≤ w →
+    p + q = w →
+      q ≤ p →
+        w / 8 < q →
+          (∃ n, q = ↑n) →
+            0 ≤ E →
+              w / (w + 4) * ((p - q) / w) ^ 2 + (q / (q + 2) - Real.log 2) * (E / (p * q)) ≤
+                  1 / w * Real.log (w / 8 * (1 + 4 / w) ^ 4 / (1 - 2 / w)) →
+                26 ≤ q ∧ E / (p * q) + 4 * ((p - q) / w) ^ 2 < 1 / 6
+'P285.budget10_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_maxima : ∀ {p q E U V h : ℝ},
+  0 < p →
+    0 < q →
+      E / (p * q) + 4 * h ^ 2 < 1 / 6 →
+        q * (p - 2 * U) ≤ E →
+          p * (q - 2 * V) ≤ E →
+            (1 - E / (p * q)) * p / 2 ≤ U ∧ (1 - E / (p * q)) * q / 2 ≤ V ∧ 5 * p / 12 < U ∧ 5 * q / 12 < V ∧ E < U * V
+'P285.budget_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_adjacent : ∀ {p q E U V h : ℝ} {Adjacent : Prop},
+  0 < p →
+    0 < q →
+      E / (p * q) + 4 * h ^ 2 < 1 / 6 → q * (p - 2 * U) ≤ E → p * (q - 2 * V) ≤ E → (¬Adjacent → U * V ≤ E) → Adjacent
+'P285.budget_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_lambda : ∀ {p q : ℝ}, 0 < q → q ≤ p → q / (q + 2) * (1 / p + 1 / q) ≤ 1 / (q + 2) + 1 / (p + 2)
+'P285.budget_lambda' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_loss : ∀ {p q w E U V : ℝ},
+  p + q = w →
+    q ≤ p →
+      26 ≤ q →
+        E / (p * q) + 4 * ((p - q) / w) ^ 2 < 1 / 6 →
+          q * (p - 2 * U) ≤ E → p * (q - 2 * V) ≤ E → 13 / 18 < (1 / (q + 2) + 1 / (p + 2)) * min U V
+'P285.budget_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.budget_exterior : ∀ {L U V T E a b : ℝ},
+  0 ≤ L →
+    0 ≤ T →
+      13 / 18 < L * min U V →
+        a * b + min U V * T ≤ E →
+          ∀ {A : ℝ} {n : ℕ}, T = ↑n → A ≤ 2 ^ n → A * Real.exp (-L * E) ≤ Real.exp (-T / 45) * Real.exp (-L * (a * b))
+'P285.budget_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.outer_peak : ∀ {A B c t : ℝ}, 0 ≤ t → 0 ≤ B → A ≤ B * c → A * t ≤ B * Real.exp (c * t - 1)
+'P285.outer_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.outer_constants : 8 / 3 * Real.exp (-1) < 99 / 100 ∧ 32 / 21 * Real.exp (-(15 / 34)) < 99 / 100
+'P285.outer_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.outer13 : ∀ {F k N t : ℝ},
+  0 ≤ t →
+    34 ≤ N →
+      1 ≤ k → (∃ n, k = ↑n) → k / N ≤ t → F ≤ 4 * (k + 1) * t * (1 - t) * Real.exp (-2 * k * t + k / N) → F < 99 / 100
+'P285.outer13' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Balance.side : ℕ → ℕ → Finset ℕ
+P285.Balance.nextLayer : ℕ → ℕ → Bool
+@P285.Balance.mem_side : ∀ {d i a : ℕ}, a ∈ P285.Balance.side d i ↔ (1 ≤ a ∧ a ≤ d + 1) ∧ a % 2 = i % 2
+'P285.Balance.mem_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.nextLayer_iff : ∀ {i j : ℕ}, P285.Balance.nextLayer i j = true ↔ i + 1 = j ∨ j + 1 = i
+'P285.Balance.nextLayer_iff' depends on axioms: [propext]
+P285.Balance.nextLayer_flip : flip P285.Balance.nextLayer = P285.Balance.nextLayer
+'P285.Balance.nextLayer_flip' depends on axioms: [propext, Quot.sound]
+@P285.Balance.side_eq : ∀ {i j : ℕ} (d : ℕ), i % 2 = j % 2 → P285.Balance.side d i = P285.Balance.side d j
+'P285.Balance.side_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.side_union : ∀ {i j : ℕ} (d : ℕ),
+  i % 2 ≠ j % 2 → P285.Balance.side d i ∪ P285.Balance.side d j = Finset.Icc 1 (d + 1)
+'P285.Balance.side_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.side_disjoint : ∀ {i j : ℕ} (d : ℕ),
+  i % 2 ≠ j % 2 → Disjoint (P285.Balance.side d i) (P285.Balance.side d j)
+'P285.Balance.side_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.side_count : ∀ {i j : ℕ} (d : ℕ) (x : ℕ → ℕ),
+  i % 2 ≠ j % 2 →
+    P285.Balance.count (P285.Balance.side d i) x + P285.Balance.count (P285.Balance.side d j) x =
+      ∑ a ∈ Finset.Icc 1 (d + 1), x a
+'P285.Balance.side_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Balance.side_degree : ∀ (d i j : ℕ),
+  P285.Balance.degreeTwo (P285.Balance.side d i) (P285.Balance.side d j) P285.Balance.nextLayer
+'P285.Balance.side_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.side_powers : ∀ {i j : ℕ} (d : ℕ) (x : ℕ → ℕ),
+  x 1 = 0 →
+    x (d + 1) = 0 →
+      i % 2 ≠ j % 2 →
+        P285.Balance.sizes (P285.Balance.side d i) x *
+            P285.Balance.powers (P285.Balance.side d i) (P285.Balance.side d j) x x P285.Balance.nextLayer =
+          ∏ a ∈ P285.Balance.side d i, (1 + ↑(x a)) * (2 + ↑(x (a - 1)) + ↑(x (a + 1))) ^ x a
+'P285.Balance.side_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.side_phi : ∀ {i j : ℕ} (d : ℕ) (x : ℕ → ℕ),
+  x 1 = 0 →
+    x (d + 1) = 0 →
+      i % 2 ≠ j % 2 →
+        P285.Balance.phi (P285.Balance.side d i) (P285.Balance.side d j) x x P285.Balance.nextLayer =
+          ↑(P285.excessProd d x)
+'P285.Balance.side_phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.lower_power : ∀ {w : ℕ},
+  64 ≤ w → (1 - 2 / ↑w) * (↑w / 2 + 2) ^ w ≤ (↑(P285.Y w) + 2) ^ P285.X w * (↑(P285.X w) + 2) ^ P285.Y w
+'P285.Balance.lower_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.lower7 : ∀ {w : ℕ}, 64 ≤ w → (1 - 2 / ↑w) * (↑w / 2) ^ 3 / 4 * (↑w / 2 + 2) ^ w ≤ ↑(P285.second w)
+'P285.Balance.lower7' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.balance11 : ∀ {α : Type u_1} {β : Type u_2} (s : Finset α) (t : Finset β) (x : α → ℕ) (y : β → ℕ)
+  (R : α → β → Bool) {w : ℝ},
+  64 ≤ w →
+    P285.Balance.mass s x + P285.Balance.mass t y = w →
+      P285.Balance.mass t y ≤ P285.Balance.mass s x →
+        P285.Balance.degreeTwo s t R →
+          P285.Balance.degreeTwo t s (flip R) →
+            (1 - 2 / w) * (w / 2) ^ 3 / 4 * (w / 2 + 2) ^ (P285.Balance.count s x + P285.Balance.count t y) ≤
+                P285.Balance.phi s t x y R →
+              26 ≤ P285.Balance.mass t y ∧
+                P285.Balance.missing s t x y R / (P285.Balance.mass s x * P285.Balance.mass t y) +
+                    4 * ((P285.Balance.mass s x - P285.Balance.mass t y) / w) ^ 2 <
+                  1 / 6
+'P285.Balance.balance11' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.pos_max : ∀ {x : ℕ → ℕ} {s : Finset ℕ}, 0 < P285.Balance.mass s x → ∃ a ∈ s, 0 < x a ∧ ∀ b ∈ s, x b ≤ x a
+'P285.Balance.pos_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.excess_peaks : ∀ {d w : ℕ} {x : ℕ → ℕ},
+  x 1 = 0 →
+    x (d + 1) = 0 →
+      64 ≤ w →
+        ∑ a ∈ Finset.Icc 1 (d + 1), x a = w →
+          P285.second w ≤ P285.excessProd d x →
+            ∃ i j,
+              2 ≤ i ∧
+                i ≤ d ∧
+                  2 ≤ j ∧
+                    j ≤ d ∧
+                      (i + 1 = j ∨ j + 1 = i) ∧
+                        0 < x i ∧
+                          0 < x j ∧
+                            (∀ a ∈ P285.Balance.side d i, x a ≤ x i) ∧
+                              (∀ b ∈ P285.Balance.side d j, x b ≤ x j) ∧
+                                P285.Balance.count (P285.Balance.side d j) x ≤
+                                    P285.Balance.count (P285.Balance.side d i) x ∧
+                                  26 ≤ P285.Balance.count (P285.Balance.side d j) x ∧
+                                    13 / 18 <
+                                      (1 / (P285.Balance.mass (P285.Balance.side d j) x + 2) +
+                                          1 / (P285.Balance.mass (P285.Balance.side d i) x + 2)) *
+                                        min ↑(x i) ↑(x j)
+'P285.Balance.excess_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.peaks : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.ValidProfile d w m →
+    m (d + 1) = 1 →
+      64 ≤ w →
+        P285.second w ≤ P285.fullProd d m →
+          have x := fun j => m j - 1;
+          ∃ i j,
+            2 ≤ i ∧
+              i ≤ d ∧
+                2 ≤ j ∧
+                  j ≤ d ∧
+                    (i + 1 = j ∨ j + 1 = i) ∧
+                      0 < x i ∧
+                        0 < x j ∧
+                          (∀ a ∈ P285.Balance.side d i, x a ≤ x i) ∧
+                            (∀ b ∈ P285.Balance.side d j, x b ≤ x j) ∧
+                              P285.Balance.count (P285.Balance.side d j) x ≤
+                                  P285.Balance.count (P285.Balance.side d i) x ∧
+                                26 ≤ P285.Balance.count (P285.Balance.side d j) x ∧
+                                  13 / 18 <
+                                    (1 / (P285.Balance.mass (P285.Balance.side d j) x + 2) +
+                                        1 / (P285.Balance.mass (P285.Balance.side d i) x + 2)) *
+                                      min ↑(x i) ↑(x j)
+'P285.Balance.peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Balance.fourRest : ℕ → ℕ → ℕ → Finset ℕ
+P285.Balance.fourTail : ℕ → ℕ → ℕ → (ℕ → ℕ) → ℕ
+@P285.Balance.four_count : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        P285.Balance.count (P285.Balance.side d i) x =
+          x i + x (2 * j - i) + P285.Balance.count (P285.Balance.fourRest d i j) x
+'P285.Balance.four_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.four_sizes : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        P285.Balance.sizes (P285.Balance.side d i) x * P285.Balance.sizes (P285.Balance.side d j) x ≤
+          (1 + ↑(x i)) * (1 + ↑(x j)) * (1 + ↑(x (2 * j - i))) * (1 + ↑(x (2 * i - j))) *
+            2 ^ P285.Balance.fourTail d i j x
+'P285.Balance.four_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.four_missing : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        ↑(x (2 * j - i)) * ↑(x (2 * i - j)) + ↑(min (x i) (x j)) * ↑(P285.Balance.fourTail d i j x) ≤
+          P285.Balance.missing (P285.Balance.side d i) (P285.Balance.side d j) x x P285.Balance.nextLayer
+'P285.Balance.four_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.four_bounds : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        x i + x (2 * j - i) ≤ P285.Balance.count (P285.Balance.side d i) x ∧
+          x j + x (2 * i - j) ≤ P285.Balance.count (P285.Balance.side d j) x ∧
+            P285.Balance.count (P285.Balance.side d i) x + P285.Balance.count (P285.Balance.side d j) x =
+                x i + x j + x (2 * j - i) + x (2 * i - j) + P285.Balance.fourTail d i j x ∧
+              ↑(x (2 * j - i)) * ↑(x (2 * i - j)) + ↑(min (x i) (x j)) * ↑(P285.Balance.fourTail d i j x) ≤
+                  P285.Balance.missing (P285.Balance.side d i) (P285.Balance.side d j) x x P285.Balance.nextLayer ∧
+                P285.Balance.sizes (P285.Balance.side d i) x * P285.Balance.sizes (P285.Balance.side d j) x ≤
+                  (1 + ↑(x i)) * (1 + ↑(x j)) * (1 + ↑(x (2 * j - i))) * (1 + ↑(x (2 * i - j))) *
+                    2 ^ P285.Balance.fourTail d i j x
+'P285.Balance.four_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.four_three : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        P285.Balance.fourTail d i j x = 0 →
+          min (x (2 * j - i)) (x (2 * i - j)) = 0 → ∃ k, 2 ≤ k ∧ k ≤ d ∧ P285.InThree d k x
+'P285.Balance.four_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.Balance.four_three_inner : ∀ {d i j : ℕ} (x : ℕ → ℕ),
+  2 ≤ i ∧ i ≤ d →
+    2 ≤ j ∧ j ≤ d →
+      P285.Balance.nextLayer i j = true →
+        P285.Balance.fourTail d i j x = 0 →
+          min (x (2 * j - i)) (x (2 * i - j)) = 0 →
+            4 ≤ d → x 1 = 0 → x (d + 1) = 0 → ∃ k, 3 ≤ k ∧ k < d ∧ P285.InThree d k x
+'P285.Balance.four_three_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.near_split : ∀ {p q w : ℕ},
+  64 ≤ w → p + q = w → 99 / 100 * ((↑p + 2) ^ 2 * (↑q + 1) / 4 * ((↑q + 2) ^ p * (↑p + 2) ^ q)) < ↑(P285.second w)
+'P285.near_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.wing_factor : ∀ {p q k z : ℝ},
+  32 ≤ p →
+    0 ≤ q →
+      q ≤ p →
+        1 ≤ k →
+          (∃ n, k = ↑n) →
+            k ≤ z →
+              z ≤ p →
+                k ≤ q →
+                  (z + 1) * (k + 1) * (p + 1 - z) * (q + 1 - k) * Real.exp (-(1 / (q + 2) + 1 / (p + 2)) * (z * k)) <
+                    99 / 100 * ((p + 2) ^ 2 * (q + 1) / 4)
+'P285.wing_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.final_factor : ∀ {p q k z T : ℝ},
+  32 ≤ p →
+    0 ≤ q →
+      q ≤ p →
+        0 ≤ k →
+          (∃ n, k = ↑n) →
+            k ≤ z →
+              z ≤ p →
+                k ≤ q →
+                  (∃ n, T = ↑n) →
+                    99 / 100 * ((p + 2) ^ 2 * (q + 1) / 4) <
+                        (z + 1) * (k + 1) * (p + 1 - z) * (q + 1 - k) *
+                            Real.exp (-(1 / (q + 2) + 1 / (p + 2)) * (z * k)) *
+                          Real.exp (-T / 45) →
+                      T = 0 ∧ k = 0
+'P285.final_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.remaining : ∀ {p q a b U V T : ℕ} {E : ℝ},
+  64 ≤ p + q →
+    q ≤ p →
+      U + a ≤ p →
+        V + b ≤ q →
+          ↑a * ↑b + ↑(min U V) * ↑T ≤ E →
+            13 / 18 < (1 / (↑q + 2) + 1 / (↑p + 2)) * min ↑U ↑V →
+              ↑(P285.second (p + q)) ≤
+                  (↑q + 2) ^ p * (↑p + 2) ^ q * Real.exp (-(1 / (↑q + 2) + 1 / (↑p + 2)) * E) *
+                    ((1 + ↑U) * (1 + ↑V) * (1 + ↑a) * (1 + ↑b) * 2 ^ T) →
+                T = 0 ∧ min a b = 0
+'P285.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.dpos : ∀ (w : ℕ), 0 < P285.D w
+'P285.dpos' depends on axioms: [propext]
+P285.gap : ∀ (w : ℕ), P285.second w < P285.first w
+'P285.gap' depends on axioms: [propext, Quot.sound]
+@P285.fixed_support : ∀ {a c w : ℕ},
+  64 ≤ w →
+    a + c = P285.X w →
+      (P285.second w ≤ (a + 1) * (c + 1) * P285.D w ↔
+        (a = P285.u w ∧ c = P285.v w ∨ a = P285.v w ∧ c = P285.u w) ∨
+          a = P285.u w - 1 ∧ c = P285.v w + 1 ∨ a = P285.v w + 1 ∧ c = P285.u w - 1)
+'P285.fixed_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.loss_scale : ∀ {w : ℕ}, 64 ≤ w → (w + 5) * (P285.first w - P285.second w) < P285.first w
+'P285.loss_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.loss_excludes : ∀ {w t : ℕ}, 64 ≤ w → P285.first w ≤ (w + 5) * (P285.first w - t) → t < P285.second w
+'P285.loss_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.end_excludes : ∀ {w t : ℕ}, 64 ≤ w → 2 * t ≤ P285.first w → t < P285.second w
+'P285.end_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.saturation : ∀ {V : Type} [Finite V] {G J : SimpleGraph V} {w : ℕ},
+  64 ≤ w →
+    G ≤ J →
+      J.Connected →
+        P285.second w ≤ P285.tau G →
+          P285.tau J = P285.first w ∨ P285.tau J ≤ P285.second w →
+            (P285.tau J = P285.first w →
+                ∀ e ∈ J.edgeSet, P285.first w ≤ (w + 5) * (P285.first w - P285.tau (J.deleteEdges {e}))) →
+              G = J
+'P285.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.same_template : ∀ {V : Type} [Finite V] {d w i : ℕ} {G H : SimpleGraph V} {b : Bool},
+  P285.realizes G d w i b → P285.realizes H d w i b → Nonempty (G ≃g H)
+'P285.same_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.occupied : ∀ {V : Type} [Finite V] {d w i : ℕ} {f : V → ℕ} {b : Bool},
+  64 ≤ w →
+    (∀ (k : ℕ), 1 ≤ k → k ≤ d + 1 → {x | f x = k}.ncard = P285.sizes w i k b) →
+      ∀ (k : ℕ), 1 ≤ k → k ≤ d + 1 → ∃ x, f x = k
+'P285.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.label_rigidity : ∀ {V : Type} {d : ℕ} {f g : V → ℕ},
+  4 ≤ d →
+    (∀ (x : V), 1 ≤ f x ∧ f x ≤ d + 1) →
+      (∀ (x : V), 1 ≤ g x ∧ g x ≤ d + 1) →
+        (∀ (k : ℕ), 1 ≤ k → k ≤ d + 1 → ∃ x, f x = k) →
+          (∀ (k : ℕ), 1 ≤ k → k ≤ d + 1 → ∃ x, g x = k) →
+            {x | f x = 1}.ncard = 1 →
+              {x | f x = d + 1}.ncard = 1 →
+                P285.layerGraph f = P285.layerGraph g → (∀ (x : V), g x = f x) ∨ ∀ (x : V), g x + f x = d + 2
+'P285.label_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.class_iff : ∀ {V : Type} [Finite V] {d w i j : ℕ} {G H : SimpleGraph V},
+  4 ≤ d →
+    64 ≤ w →
+      3 ≤ i →
+        i < d → 3 ≤ j → j < d → P285.realizes G d w i true → P285.realizes H d w j true → (Nonempty (G ≃g H) ↔ i = j)
+'P285.class_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.FullClass : ℕ → ℕ → Prop
+P285.TemplateCount : ℕ → ℕ → Prop
+P285.Loss : ℕ → ℕ → Prop
+P285.reduce285 : (∀ (d w : ℕ), 4 ≤ d → 64 ≤ w → P285.FullClass d w) →
+  (∀ (d w : ℕ), 4 ≤ d → 64 ≤ w → P285.TemplateCount d w) → (∀ (d w : ℕ), 4 ≤ d → 64 ≤ w → P285.Loss d w) → P285.Goal285
+'P285.reduce285' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.change_first : ∀ {V : Type} {x y : V} {T : SimpleGraph V},
+  T.IsTree → x ≠ y → ¬T.Adj x y → ∃ z, T.Adj x z ∧ (T.deleteEdges {s(x, z)} ⊔ SimpleGraph.edge x y).IsTree
+'P285.change_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.edge_share : ∀ {V : Type} [inst : Finite V] {x y : V} {G : SimpleGraph V},
+  G.Adj x y → P285.tau G ≤ (G.neighborSet x).ncard * P285.edgeLoss G s(x, y)
+'P285.edge_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.neighbor_bound : ∀ {d w : ℕ} {J : P285.Graph d w},
+  64 ≤ w → P285.patternAt d w J false → ∀ (x : Fin (d + 1 + w)), (SimpleGraph.neighborSet J x).ncard ≤ w + 5
+'P285.neighbor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.loss_of_value : ∀ {d w : ℕ}, 64 ≤ w → P285.TemplateCount d w → P285.Loss d w
+'P285.loss_of_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.reduce_two : (∀ (d w : ℕ), 4 ≤ d → 64 ≤ w → P285.FullClass d w) →
+  (∀ (d w : ℕ), 4 ≤ d → 64 ≤ w → P285.TemplateCount d w) → P285.Goal285
+'P285.reduce_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.Compression285 : Prop
+P285.Product285 : Prop
+P285.FitsProfile : ℕ → ℕ → ℕ → (ℕ → ℕ) → Bool → Prop
+@P285.classify_singleton : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.Compression285 →
+    4 ≤ d →
+      64 ≤ w →
+        P285.ValidProfile d w m →
+          m (d + 1) = 1 →
+            P285.second w ≤ P285.fullProd d m →
+              ∃ i,
+                3 ≤ i ∧
+                  i < d ∧
+                    (P285.fullProd d m = P285.first w ∧ P285.FitsProfile d w i m false ∨
+                      P285.fullProd d m = P285.second w ∧ P285.FitsProfile d w i m true)
+'P285.classify_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.max_singleton : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.Compression285 → 4 ≤ d → 64 ≤ w → P285.ValidProfile d w m → m (d + 1) = 1 → P285.fullProd d m ≤ P285.first w
+'P285.max_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.singleton_of_high : ∀ {d w : ℕ} {m : ℕ → ℕ},
+  P285.Compression285 → 4 ≤ d → 64 ≤ w → P285.ValidProfile d w m → P285.second w ≤ P285.fullProd d m → m (d + 1) = 1
+'P285.singleton_of_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.pattern_of_fit : ∀ {d w i : ℕ} {r : Bool} {f : Fin (d + 1 + w) → ℕ},
+  (∀ (z : Fin (d + 1 + w)), 1 ≤ f z ∧ f z ≤ d + 1) →
+    3 ≤ i → i < d → P285.FitsProfile d w i (P285.layerSize f) r → P285.patternAt d w (P285.layerGraph f) r
+'P285.pattern_of_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.fullClass_of_profile : ∀ {d w : ℕ}, P285.Compression285 → P285.Product285 → 4 ≤ d → 64 ≤ w → P285.FullClass d w
+'P285.fullClass_of_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.templateCount_of_product : ∀ {d w : ℕ}, P285.Product285 → 4 ≤ d → 64 ≤ w → P285.TemplateCount d w
+'P285.templateCount_of_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.reduce_profile : P285.Compression285 → P285.Product285 → P285.Goal285
+'P285.reduce_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.product_identity : P285.Product285
+'P285.product_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.compress : P285.Compression285
+'P285.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+P285.strictSecond : P285.Goal285
+'P285.strictSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.delete_with_twin : ∀ {V : Type} {f : V → ℕ} {a b : V} {d : ℕ} [Finite V],
+  4 ≤ d →
+    (∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1) →
+      (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → ∃ z, f z = j) →
+        1 < {z | f z = f a}.ncard →
+          ∀ {t : V},
+            2 ≤ f t ∧ f t ≤ d →
+              (P285.layerGraph f).Adj a t → t ≠ b → P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d
+'P285.delete_with_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.delete_wing : ∀ {V : Type} {f : V → ℕ} {a : V} {d w i : ℕ} [Finite V],
+  4 ≤ d →
+    64 ≤ w →
+      3 ≤ i →
+        i < d →
+          (∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1) →
+            (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {z | f z = j}.ncard = P285.sizes w i j false) →
+              f a + 1 = i ∨ i + 1 = f a → ∀ (b : V), P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d
+'P285.delete_wing' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.singleton_bridge : ∀ {V : Type} {f : V → ℕ} {a b : V},
+  f a + 1 = f b → {z | f z = f a}.ncard = 1 → {z | f z = f b}.ncard = 1 → (P285.layerGraph f).IsBridge s(a, b)
+'P285.singleton_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.delete_first_iff : ∀ {V : Type} {f : V → ℕ} {a b : V} {d w i : ℕ} [Finite V],
+  4 ≤ d →
+    64 ≤ w →
+      3 ≤ i →
+        i < d →
+          (∀ (z : V), 1 ≤ f z ∧ f z ≤ d + 1) →
+            (∀ (j : ℕ), 1 ≤ j → j ≤ d + 1 → {z | f z = j}.ncard = P285.sizes w i j false) →
+              (P285.layerGraph f).Adj a b →
+                (P285.admissible ((P285.layerGraph f).deleteEdges {s(a, b)}) d ↔
+                    ¬(P285.layerGraph f).IsBridge s(a, b)) ∧
+                  (¬(P285.layerGraph f).IsBridge s(a, b) ↔ (f a + 1 = i ∨ i + 1 = f a) ∨ f b + 1 = i ∨ i + 1 = f b)
+'P285.delete_first_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@P285.delete_legal_of_first : ∀ {V : Type} {d w i : ℕ} [Finite V] {G : SimpleGraph V},
+  4 ≤ d →
+    64 ≤ w →
+      3 ≤ i →
+        i < d →
+          P285.realizes G d w i false →
+            ∀ {e : Sym2 V}, e ∈ G.edgeSet → (P285.admissible (G.deleteEdges {e}) d ↔ ¬G.IsBridge e)
+'P285.delete_legal_of_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axioms checked 208
+Checking Domain
+Checking Wings
+Checking Layers
+Checking Realize
+Checking Count
+Checking Kirchhoff
+Checking Split
+Checking Profile
+Checking Quotient
+Checking Interface
+Checking Balance
+Checking Budget
+Checking Outer
+Checking Peak
+Checking Four
+Checking Window
+Checking Reduction
+Checking Classes
+Checking Assembly
+Checking Exchange
+Checking Classification
+Checking StrictSecond
+Checking DeleteLegal
+Checking Audit
+PASS 24 modules built and replayed
